@@ -30,6 +30,7 @@ const galleryCategories: { id: string; title: string; confidential?: boolean; it
           "/wips/tm-poa-full.webp", "/wips/tm-status-full.webp", "/wips/tm-cost-full.webp", "/wips/tm-erd-full.webp",
         ],
         thumbnail: "/work/tm-overview.webp",
+        confidential: true,
       },
       {
         id: "tm-screens",
